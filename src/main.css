@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme{
+    --color-primary: #FFF5BA;
+    --color-secondary: #C7CEEA;
+    --color-button-add: #B5EAD7;
+    --color-button-delete: #FF9AA2;
+}
